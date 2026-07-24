@@ -36,3 +36,5 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=harithas-dev&theme=tokyonight)
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=harithas-dev&layout=compact&theme=tokyonight)
+
+![](https://komarev.com/ghpvc/?username=harithas-dev&color=blue)
